@@ -16,13 +16,13 @@ img{display:block;width:100%;height:auto}
 header{background:var(--forest);color:var(--white)}
 header .in{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center;padding-top:clamp(32px,6vw,72px);padding-bottom:clamp(32px,6vw,72px)}
 header p{margin-top:20px;max-width:34em}header a{color:var(--white)}
-header .art img{width:min(100%,320px);margin:auto;border-radius:50%;border:4px solid var(--sage)}
-@media(max-width:640px){header .in{grid-template-columns:1fr;gap:28px}header .art{order:-1}header .art img{width:200px;margin:0}}
+header .art img{width:min(100%,320px);margin:auto;border-radius:50%;border:7px solid var(--sage);background:var(--mist);box-shadow:3px 3px 5px rgba(0,0,0,.6)}
+@media(max-width:640px){header .in{grid-template-columns:1fr;gap:28px}header .art{order:-1}header .art img{width:200px;margin:0;border-width:4px}}
 </style>
 <header><div class="in"><div class="t"><h1>Anders Plougmand</h1>
 <p>I study IT Product Development and work across interaction design, graphics and code. These are the courses and projects I have done throughout my studies at Aarhus University.</p>
 <p><a href="mailto:ande812a@gmail.com">ande812a@gmail.com</a></p></div>
-<div class="art"><img src="img/anders.jpg" alt="Portrait of Anders Plougmand"></div></div></header>
+<div class="art"><img src="img/portrait.jpg" alt="Portrait of Anders Plougmand"></div></div></header>
 <style>
 article{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(20px,4vw,52px);align-items:center;padding:clamp(36px,5vw,64px) 0;border-top:1px solid var(--sage)}
 article:first-child{border:0}article.r{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}article.r>.pic{order:2}
@@ -40,7 +40,7 @@ article p+p{margin-top:12px}
 <article class="txt"><div><h2>Moral reasoning in small language models</h2><p class="meta">Natural Language Processing, 2026. Group of three</p></div>
 <div><p>We tested whether several AI agents arguing different sides help a small model reason about moral dilemmas. Independent viewpoints improved the reasoning more than debate did.</p></div></article>
 <article><div class="pic"><img src="img/password.jpg" alt="Physical password modules connected by cable around an illustrated scene of a bottle wearing a helmet by a volcano"></div>
-<div><h2>Password Universe</h2><p class="meta">Innovation project, 2026. Group of three</p><p>A tangible learning system where children build passwords from physical modules such as places, animals and hats, and see them turn into a picture. We tested it with pupils and teachers at a school.</p><p>My focus: graphics and programming.</p></div></article>
+<div><h2>Password Universe</h2><p class="meta">Innovation project, 2026. Group of three</p><p>A tangible learning system where children build passwords from physical modules such as places, animals and hats, and see them turn into a picture. We tested it with pupils and teachers at a school.</p></div></article>
 <article class="r"><div class="pic"><img src="img/etilbudsavis.jpg" alt="Four phone screens showing food search, shopping list, recipes and fridge contents"></div>
 <div><h2>Redesign of eTilbudsavis</h2><p class="meta">Sustainable Interaction Design, 2025. Individual</p><p>A concept redesign of the Danish offers app. It adds food kilometres and life cycle information to search and shopping lists, and lets people include what is already in the fridge.</p></div></article>
 <article class="txt"><div><h2>Recognising brain tumours with few labels</h2><p class="meta">Deep Learning for Visual Recognition, 2025. Group of three</p></div>
