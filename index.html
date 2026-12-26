@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Anders Plougmand portfolio</title>
+<meta name="description" content="A simple one-page design and technology portfolio for Anders Plougmand. Shows finished university projects with images and short descriptions: tangible interaction, data visualization, app redesign, product design and illustration. White and forest green.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--deep:#1D2B26;--forest:#2F4F43;--leaf:#2F6B52;--grey:#4F625A;--mist:#E3ECE4;--sage:#A9C4B2;--white:#FAFAF5;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--deep);font:17px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1{font-weight:300;font-size:clamp(38px,5.5vw,64px);line-height:1.05}h2{font-weight:300;font-size:clamp(28px,3.4vw,40px);line-height:1.1}h3{font-size:19px}
+a{color:var(--leaf);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--sage);outline-offset:3px}
+img{display:block;width:100%;height:auto}
+.in{max-width:1180px;margin:auto;padding:0 max(20px,4vw)}
+.meta{color:var(--grey);font-size:15px;margin:6px 0 12px}
+</style></head><body>
+<style>
+header{background:var(--forest);color:var(--white)}
+header .in{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,72px);align-items:end;padding-top:clamp(32px,6vw,72px)}
+header .t{padding-bottom:clamp(32px,6vw,72px)}header p{margin-top:20px;max-width:34em}header a{color:var(--white)}
+header .art{height:clamp(260px,42vw,480px);overflow:hidden;border-radius:8px 8px 0 0}header .art img{height:100%;object-fit:cover;object-position:50% 40%}
+@media(max-width:640px){header .in{grid-template-columns:1fr;gap:0}header .t{padding-bottom:28px}}
+</style>
+<header><div class="in"><div class="t"><h1>Anders Plougmand</h1>
+<p>I study IT Product Development at Aarhus University and work across interaction design, graphics and code. These are my finished projects.</p>
+<p><a href="mailto:ande812a@gmail.com">ande812a@gmail.com</a></p></div>
+<div class="art"><img src="img/poster.jpg" alt="Illustration of a student's desk with a monitor, 3D printer and purple armchair"></div></div></header>
+<style>
+article{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(20px,4vw,52px);align-items:center;padding:clamp(36px,5vw,64px) 0;border-top:1px solid var(--sage)}
+article:first-child{border:0}article:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}article:nth-child(even)>.pic{order:2}
+.pic{border:1px solid var(--mist);border-radius:8px;overflow:hidden}.two{display:grid;gap:10px;border:0;border-radius:0}.two img{border-radius:8px}
+article p+p{margin-top:12px}
+@media(max-width:760px){article,article:nth-child(even){grid-template-columns:1fr}article:nth-child(even)>.pic{order:0}}
+</style>
+<main class="in">
+<article><div class="pic"><img src="img/password.jpg" alt="Physical password modules connected by cable around an illustrated scene of a bottle wearing a helmet by a volcano"></div>
+<div><h2>Password Universe</h2><p class="meta">Innovation project, 2026. Group of three</p><p>A tangible learning system where children build passwords from physical modules such as places, animals and hats, and see them turn into a picture. We tested it with pupils and teachers at a school.</p><p>My focus: graphics and programming.</p></div></article>
+<article><div class="pic two"><img src="img/brick1.jpg" alt="LEGO corner pieces on a board with projected notes and a hand drawing"><img src="img/brick2.jpg" alt="The same board shown in a laptop browser"></div>
+<div><h2>BrickBoard</h2><p class="meta">Multimodal Interaction, 2026. Group project</p><p>A shared board for hybrid meetings. People in the room place LEGO frames on a table. A camera recognises them, a projector fills them with content, and remote participants edit the same board in a browser.</p></div></article>
+<article><div class="pic"><img src="img/github.jpg" alt="Dark interface with a colour-coded matrix of economies beside small charts over time"></div>
+<div><h2>GitHub collaborations between economies</h2><p class="meta">Data Visualization, 2026. Group of three</p><p>An interactive visualization that shows which economies work together on GitHub more, or less, than their overall activity would suggest, and how that changes over time.</p><p><a href="https://ande812a.github.io/github-collaborations/">Open the visualization</a><br><a href="https://youtu.be/EgtPixv8uX4">Watch the demo</a></p></div></article>
+<article><div class="pic"><img src="img/etilbudsavis.jpg" alt="Four phone screens showing food search, shopping list, recipes and fridge contents"></div>
+<div><h2>Redesign of eTilbudsavis</h2><p class="meta">Sustainable Interaction Design, 2025. Individual</p><p>A concept redesign of the Danish offers app. It adds food kilometres and life cycle information to search and shopping lists, and lets people include what is already in the fridge.</p></div></article>
+<article><div class="pic"><img src="img/fashion.jpg" alt="Illustrated storyboard of a person checking a wardrobe, shopping online and returning a parcel"></div>
+<div><h2>Slowing down fast fashion</h2><p class="meta">Bachelor's project, 2025. Group of three</p><p>A digital wardrobe for keeping track of your clothes and sharing them with friends. It builds on interviews about shopping habits and was tried out by six friends in a one-week pilot study.</p></div></article>
+<article><div class="pic"><img src="img/inventory.jpg" alt="Inventory screen with two lists of drinks and supplies"></div>
+<div><h2>Inventory for an event boat</h2><p class="meta">Experimental System Development, 2024. Group of four</p><p>A drag-and-drop inventory system for a harbour event company in Aarhus, developed from interviews and visits. In testing, the four main tasks could be completed without knowing the system beforehand.</p></div></article>
+</main>
+<style>
+.k{background:var(--mist);padding:clamp(40px,6vw,72px) 0}.k .meta{max-width:42em;font-size:17px}
+.g{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:24px}.g figure{margin:0;grid-column:span 2}.g figure:nth-child(-n+2){grid-column:span 3}
+.g img{border-radius:8px;background:#fff;aspect-ratio:1.48;object-fit:contain}figcaption{margin-top:6px;font-size:15px}
+@media(max-width:640px){.g figure,.g figure:nth-child(-n+2){grid-column:span 6}}
+</style>
+<section class="k"><div class="in"><h2>One kettle, five styles</h2><p class="meta">Design course, autumn 2024. Individual. The same electric kettle redesigned in the language of five design movements, by hand and in 3D.</p>
+<div class="g"><figure><img src="img/kettle24.jpg" alt="Postmodern kettle in turquoise shaped like a power plant"><figcaption>Postmodernism</figcaption></figure>
+<figure><img src="img/kettle20.jpg" alt="Minimal grey kettle render with front, top and exploded views"><figcaption>Ulm</figcaption></figure>
+<figure><img src="img/kettle7.jpg" alt="Ornamented kettle with a fire in its base"><figcaption>Arts and Crafts</figcaption></figure>
+<figure><img src="img/kettle11.jpg" alt="Glass and metal kettle with labelled parts"><figcaption>Bauhaus</figcaption></figure>
+<figure><img src="img/kettle15.jpg" alt="Curved turquoise kettle with labelled parts"><figcaption>Streamline</figcaption></figure></div></div></section>
+<style>
+.p{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center;padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(40px,6vw,72px)}.p img{border-radius:8px}.p section+section{margin-top:44px}.p h3{margin-top:20px}
+@media(max-width:700px){.p{grid-template-columns:1fr}}
+footer{background:var(--deep);color:var(--white);padding:36px 0}footer a{color:var(--white)}
+</style>
+<div class="in p"><img src="img/poster.jpg" alt="The full graduation poster illustration">
+<div><section><h2>Graduation poster</h2><p class="meta">Department of Computer Science, Aarhus University, 2025</p><p>An illustration given to the IT Product Development graduates of summer 2025.</p></section>
+<section><h2>AI projects</h2><h3>Moral reasoning in small language models</h3><p class="meta">Natural Language Processing, 2026. Group of three</p><p>We tested whether several AI agents arguing different sides help a small model reason about moral dilemmas. Independent viewpoints improved the reasoning more than debate did.</p>
+<h3>Recognising brain tumours with few labels</h3><p class="meta">Deep Learning for Visual Recognition, 2025. Group of three</p><p>A contrastive learning model for MRI images. Trained on 6.25% of the training data, it reached 73.6% average accuracy.</p></section></div></div>
+<footer><div class="in">Anders Plougmand, Aarhus. <a href="mailto:ande812a@gmail.com">ande812a@gmail.com</a></div></footer>
+</body></html>
