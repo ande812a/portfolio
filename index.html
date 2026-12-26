@@ -25,7 +25,7 @@ header .art img{width:min(100%,320px);margin:auto;border-radius:50%;border:7px s
 <div class="art"><img src="img/portrait.jpg" alt="Portrait of Anders Plougmand"></div></div></header>
 <style>
 article{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,4vw,52px);align-items:center;padding:clamp(28px,3.4vw,44px) 0;border-top:1px solid var(--sage)}
-article:first-child{border:0}article.r{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}article.r>.pic{order:2}
+.sub{padding-top:clamp(24px,3vw,36px);font-size:19px;color:var(--forest)}.sub+article,article:first-child{border:0}article.r{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}article.r>.pic{order:2}
 article.txt{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:start}article.tall{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}article.r.tall{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
 .pic{border:1px solid var(--mist);border-radius:8px;overflow:hidden}.pic img{max-height:340px;object-fit:contain}.crop img{object-fit:cover;object-position:top}.mid img{object-position:center}
 .two{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:10px;border:0;border-radius:0}.two img{border-radius:8px}
@@ -34,6 +34,7 @@ article p+p{margin-top:12px}
 </style>
 <main>
 <div class="in">
+<p class="sub">My university projects in descending order, newest first</p>
 <article><div class="pic two"><img src="img/brick1.jpg" alt="LEGO corner pieces on a board with projected notes and a hand drawing"><img src="img/brick2.jpg" alt="The same board shown in a laptop browser"></div>
 <div><h2>BrickBoard</h2><p class="meta">Multimodal Interaction, 2026. Group project</p><p>A shared board for hybrid meetings. People in the room place LEGO frames on a table. A camera recognises them, a projector fills them with content, and remote participants edit the same board in a browser.</p></div></article>
 <article class="r"><div class="pic"><img src="img/github.jpg" alt="Dark interface with a colour-coded matrix of economies beside small charts over time"></div>
