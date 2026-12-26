@@ -24,12 +24,13 @@ header .art img{width:min(100%,320px);margin:auto;border-radius:50%;border:7px s
 <p><a href="mailto:ande812a@gmail.com">ande812a@gmail.com</a></p></div>
 <div class="art"><img src="img/portrait.jpg" alt="Portrait of Anders Plougmand"></div></div></header>
 <style>
-article{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(20px,4vw,52px);align-items:center;padding:clamp(36px,5vw,64px) 0;border-top:1px solid var(--sage)}
-article:first-child{border:0}article.r{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}article.r>.pic{order:2}
+article{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,4vw,52px);align-items:center;padding:clamp(28px,3.4vw,44px) 0;border-top:1px solid var(--sage)}
+article:first-child{border:0}article.r{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}article.r>.pic{order:2}
 article.txt{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:start}article.tall{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}article.r.tall{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
-.pic{border:1px solid var(--mist);border-radius:8px;overflow:hidden}.two{display:grid;gap:10px;border:0;border-radius:0}.two img{border-radius:8px}
+.pic{border:1px solid var(--mist);border-radius:8px;overflow:hidden}.pic img{max-height:340px;object-fit:contain}.crop img{object-fit:cover;object-position:top}.mid img{object-position:center}
+.two{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:10px;border:0;border-radius:0}.two img{border-radius:8px}
 article p+p{margin-top:12px}
-@media(max-width:760px){article,article.r,article.txt,article.tall,article.r.tall{grid-template-columns:1fr}article.r>.pic{order:0}article.txt{gap:0}}
+@media(max-width:760px){article,article.r,article.txt,article.tall,article.r.tall{grid-template-columns:1fr}article.r>.pic{order:0}article.txt{gap:0}.pic img{max-height:260px}}
 </style>
 <main>
 <div class="in">
@@ -45,29 +46,29 @@ article p+p{margin-top:12px}
 <div><h2>Redesign of eTilbudsavis</h2><p class="meta">Sustainable Interaction Design, 2025. Individual</p><p>A concept redesign of the Danish offers app. It adds food kilometres and life cycle information to search and shopping lists, and lets people include what is already in the fridge.</p></div></article>
 <article class="txt"><div><h2>Recognising brain tumours with few labels</h2><p class="meta">Deep Learning for Visual Recognition, 2025. Group of three</p></div>
 <div><p>A contrastive learning model for MRI images. Trained on 6.25% of the training data, it reached 73.6% average accuracy.</p></div></article>
-<article><div class="pic"><a href="img/wardrobe.jpg" aria-label="Open the wardrobe app wireframe in full size"><img src="img/wardrobe.jpg" alt="Wireframe of the digital wardrobe app: log in, browse your own clothes, share an item with friends and upload new items"></a></div>
-<div><h2>Slowing down fast fashion</h2><p class="meta">Bachelor's project, 2025. Group of three</p><p>A digital wardrobe for keeping track of your clothes and sharing them with friends. It builds on interviews about shopping habits and was tried out by six friends in a one-week pilot study.</p></div></article>
+<article><div class="pic crop"><a href="img/wardrobe.jpg" aria-label="Open the wardrobe app wireframe in full size"><img src="img/wardrobe.jpg" alt="Wireframe of the digital wardrobe app: log in, browse your own clothes, share an item with friends and upload new items"></a></div>
+<div><h2>Slowing down fast fashion</h2><p class="meta">Bachelor's project, 2025. Group of three</p><p>A digital wardrobe for keeping track of your clothes and sharing them with friends. It builds on interviews about shopping habits and was tried out by six friends in a one-week pilot study.</p><p><a href="img/wardrobe.jpg">See the full wireframe</a></p></div></article>
 <article class="r tall"><div class="pic"><img src="img/sleep.jpg" alt="Wooden shape-changing object hanging above a bed, with a close-up of its curved bands seen from below"></div>
 <div><h2>A robot for winding down</h2><p class="meta">Shape-changing Objects and Spaces, 2025. Group of three</p><p>A concept for something calmer than a phone to look at in bed. An object hanging from the ceiling moves slowly and unpredictably, inspired by the northern lights. It is meant to lower itself when you lie down and pull back up if you ignore it.</p><p>We built a smaller section of it, where three motors pull on flexible, laser-cut wooden bands.</p></div></article>
 </div>
 <style>
-.k{background:var(--mist);padding:clamp(40px,6vw,72px) 0}.k .meta{max-width:42em;font-size:17px}
-.g{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:24px}.g figure{margin:0;grid-column:span 2}.g figure:nth-child(-n+2){grid-column:span 3}
+.k{background:var(--mist);padding:clamp(32px,4vw,52px) 0}.k .meta{margin-bottom:0}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.g figure{margin:0}.g>div{align-self:center}
 .g img{border-radius:8px;background:#fff;aspect-ratio:1.48;object-fit:contain}figcaption{margin-top:6px;font-size:15px}
-@media(max-width:640px){.g figure,.g figure:nth-child(-n+2){grid-column:span 6}}
+@media(max-width:760px){.g{grid-template-columns:1fr 1fr}.g>div,.g figure:last-child{grid-column:span 2}}
 </style>
-<section class="k"><div class="in"><h2>One kettle, five styles</h2><p class="meta">Design course, autumn 2024. Individual. The same electric kettle redesigned in the language of five design movements, by hand and in 3D.</p>
-<div class="g"><figure><img src="img/kettle24.jpg" alt="Postmodern kettle in turquoise shaped like a power plant"><figcaption>Postmodernism</figcaption></figure>
+<section class="k"><div class="in g"><div><h2>One kettle, five styles</h2><p class="meta">Design course, autumn 2024. Individual. The same electric kettle redesigned in the language of five design movements, by hand and in 3D.</p></div>
+<figure><img src="img/kettle24.jpg" alt="Postmodern kettle in turquoise shaped like a power plant"><figcaption>Postmodernism</figcaption></figure>
 <figure><img src="img/kettle20.jpg" alt="Minimal grey kettle render with front, top and exploded views"><figcaption>Ulm</figcaption></figure>
 <figure><img src="img/kettle7.jpg" alt="Ornamented kettle with a fire in its base"><figcaption>Arts and Crafts</figcaption></figure>
 <figure><img src="img/kettle11.jpg" alt="Glass and metal kettle with labelled parts"><figcaption>Bauhaus</figcaption></figure>
-<figure><img src="img/kettle15.jpg" alt="Curved turquoise kettle with labelled parts"><figcaption>Streamline</figcaption></figure></div></div></section>
+<figure><img src="img/kettle15.jpg" alt="Curved turquoise kettle with labelled parts"><figcaption>Streamline</figcaption></figure></div></section>
 <div class="in">
-<article><div class="pic"><img src="img/inventory.jpg" alt="Inventory screen with two lists of drinks and supplies"></div>
+<article><div class="pic crop"><img src="img/inventory.jpg" alt="Inventory screen with two lists of drinks and supplies"></div>
 <div><h2>Inventory for an event boat</h2><p class="meta">Experimental System Development, 2024. Group of four</p><p>A drag-and-drop inventory system for a harbour event company in Aarhus, developed from interviews and visits. In testing, the four main tasks could be completed without knowing the system beforehand.</p></div></article>
-<article class="r"><div class="pic"><img src="img/seaturtle.jpg" alt="Render of an ocean-themed game board with a turtle at the start, next to a controller with two sliders"></div>
+<article class="r"><div class="pic crop mid"><img src="img/seaturtle.jpg" alt="Render of an ocean-themed game board with a turtle at the start, next to a controller with two sliders"></div>
 <div><h2>Save the Seaturtle</h2><p class="meta">Physical Computing, 2023. Group of three</p><p>A physical maze game for children. Two sliders on a controller steer a turtle, pulled by strings and motors, up the board to the beach. If it hits plastic, oil or a shark, it goes back to the start.</p></div></article>
-<article class="tall"><div class="pic"><img src="img/frisk.jpg" alt="White food container with a small display and a dial, shown assembled and with its front detached"></div>
+<article class="tall"><div class="pic crop"><img src="img/frisk.jpg" alt="White food container with a small display and a dial on the front"></div>
 <div><h2>Frisk food containers</h2><p class="meta">IT Product Design Project, 2023. Group of four</p><p>Food containers that help students waste less food. You set how many days the food will last with a dial on the container or in an app, and the app counts down the days.</p><p>The idea came from diary studies and interviews with students, and we evaluated the prototype with possible users.</p></div></article>
 <article class="r"><div class="pic"><img src="img/slidelight.jpg" alt="Wooden box with four sliders on top"></div>
 <div><h2>Slide-light</h2><p class="meta">Introductory IT product design course, 2022. Group of three</p><p>Lighting that shows which seats at a shared café table are free. A free seat is lit from under the table. When you sit down and move your slider, that light turns off and the lamp above your seat turns on.</p></div></article>
